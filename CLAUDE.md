@@ -14,7 +14,7 @@ npm run test:coverage  # Jest with coverage
 ```
 
 **Runtime**: Node 24 (see `.nvmrc` / `engines`). ESLint 10 will not run on Node < 20.19,
-and `@testing-library/jest-dom` 7 needs Node ≥ 22 — run `nvm use` before installing.
+and `@testing-library/jest-dom` 8 needs Node ≥ 22 — run `nvm use` before installing.
 
 ## Architecture
 

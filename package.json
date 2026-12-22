@@ -1,7 +1,7 @@
 {
   "private": true,
   "engines": {
-    "node": ">=24.0.0"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "next dev --turbopack",
@@ -13,38 +13,39 @@
     "refresh:project-stats": "node scripts/refresh-project-stats.mjs"
   },
   "dependencies": {
-    "@heroicons/react": "^2.1.1",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@vnedyalk0v/react19-simple-maps": "^2.0.9",
-    "next": "^16.2.11",
-    "next-intl": "^4.13.3",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "shiki": "^4.3.1"
+    "@heroicons/react": "^2.2.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@vnedyalk0v/react19-simple-maps": "^2.0.12",
+    "next": "^16.5.1",
+    "next-intl": "^4.17.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "shiki": "^4.6.1"
   },
   "overrides": {
-    "sharp": "^0.35.3",
-    "postcss": "^8.5.22"
+    "sharp": "^0.35.6",
+    "postcss": "^8.5.35",
+    "parse5": "^8.1.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@testing-library/dom": "^10.4.1",
-    "@testing-library/jest-dom": "^7.0.0",
-    "@testing-library/react": "^16.3.2",
-    "@testing-library/user-event": "^14.6.1",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.13.3",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "@typescript-eslint/eslint-plugin": "^8.65.0",
-    "@typescript-eslint/parser": "^8.65.0",
-    "eslint": "^10.7.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "jest": "^30.4.2",
-    "jest-environment-jsdom": "^30.4.1",
-    "postcss": "^8.5.22",
-    "tailwindcss": "^4.3.3",
-    "ts-jest": "^29.4.12",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "ts-jest": "^29.4.15",
     "typescript": "^5.9.3"
   }
 }
