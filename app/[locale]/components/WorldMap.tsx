@@ -1,6 +1,6 @@
 'use client';
 
-import {useState} from 'react';
+import {useState, type ComponentProps} from 'react';
 import {
   ComposableMap,
   Geographies,
@@ -10,6 +10,9 @@ import {
   createCoordinates,
 } from '@vnedyalk0v/react19-simple-maps';
 import geoData from '../../../lib/countries-110m.json';
+
+// TypeScript widens the JSON's `type: "Topology"` to string, which the prop rejects.
+const geography = geoData as unknown as ComponentProps<typeof Geographies>['geography'];
 
 type Language = {
   name: string;
@@ -111,7 +114,7 @@ export default function WorldMap({languages}: Props) {
         />
         <Graticule stroke={colors.graticule} strokeWidth={0.3} />
 
-        <Geographies geography={geoData}>
+        <Geographies geography={geography}>
           {({geographies}: {geographies: any[]}) =>
             geographies.map((geo) => {
               const slug = NUMERIC_TO_SLUG[geo.id];

@@ -1,18 +1,16 @@
 FROM node:24-alpine
 
-# ENV NODE_ENV=production
 ENV NODE_ENV=development
 
 WORKDIR /app
+RUN chown node:node /app
+USER node
 
-USER root
+COPY --chown=node:node package.json package-lock.json .npmrc ./
+RUN npm ci
 
-COPY  . .
-
-RUN npm install
-# RUN npm run build
+COPY --chown=node:node . .
 
 EXPOSE 3000
 
 CMD ["npm", "run", "dev"]
-# CMD ["npm", "run", "start"]
