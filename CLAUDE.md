@@ -57,6 +57,19 @@ draft blocking: requests to a `draft: true` post are rewritten so Next returns a
 with the correct status. Drafts are visible in `npm run dev` and when `SHOW_DRAFTS=1`, and
 hidden everywhere else (see `lib/drafts.ts`).
 
+### Docker image and deploy
+
+`output: 'standalone'` feeds the `Dockerfile` (`runner` stage: `node server.js` as user `node`,
+port 3000). The image needs no environment variable; `SHOW_DRAFTS` is the only optional one.
+Every change must work both on Vercel and in the image until the move to the VPS is done.
+
+```bash
+docker build --platform linux/amd64 -t blog:local . && scripts/smoke-image.sh blog:local
+```
+
+CI runs that same smoke test. On `main`, when the repo variable `VPS_DEPLOY` is `true`, the
+`deploy` job sends the tested image to the server, which keeps it only if `/api/health` answers.
+
 ### Layout — one 672px column
 
 `app/[locale]/layout.tsx` mounts the chrome once: `TopBar` (menu with Home first, then

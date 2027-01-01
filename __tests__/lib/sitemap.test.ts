@@ -6,7 +6,7 @@ jest.mock('../../lib/i18n/routing', () => ({
   routing: {locales: ['en', 'fr', 'de', 'es']},
 }));
 
-const BASE = 'https://alienard.vercel.app';
+const BASE = 'https://www.alienard.fr';
 const LOCALES = ['en', 'fr', 'de', 'es'];
 
 describe('sitemap', () => {

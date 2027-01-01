@@ -101,7 +101,7 @@ const registry: Record<string, ContentItem[]> = {
         es: 'Este sitio. Portafolio personal multilingüe (en/fr/de/es) con contenido en Markdown, sistema de diseño Paper & Ink propio y maquetación editorial.',
       },
       github: 'https://github.com/lienardale/nextjs-blog',
-      live: 'https://nextjs-blog-lienardale.vercel.app',
+      live: 'https://www.alienard.fr',
       tech: ['Next.js 16', 'React 19', 'TypeScript', 'next-intl'],
       tags: ['nextjs', 'typescript', 'react', 'next-intl', 'editorial'],
       stack: 'Next.js · React 19',

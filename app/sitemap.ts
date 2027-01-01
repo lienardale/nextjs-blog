@@ -1,7 +1,7 @@
 import type {MetadataRoute} from 'next';
 import {routing} from '../lib/i18n/routing';
 
-const baseUrl = 'https://alienard.vercel.app';
+const baseUrl = 'https://www.alienard.fr';
 
 // Hand-maintained list of routes to advertise. Archived posts stay listed —
 // their URLs still resolve. Draft posts (`draft: true` in lib/registry.ts) must

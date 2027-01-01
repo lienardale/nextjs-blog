@@ -1,16 +1,21 @@
-FROM node:24-alpine
-
-ENV NODE_ENV=development
-
+FROM node:24-alpine AS base
+ENV NEXT_TELEMETRY_DISABLED=1
 WORKDIR /app
-RUN chown node:node /app
-USER node
 
-COPY --chown=node:node package.json package-lock.json .npmrc ./
+FROM base AS builder
+COPY package.json package-lock.json .npmrc ./
 RUN npm ci
+COPY . .
+RUN npm run build
 
-COPY --chown=node:node . .
-
+FROM base AS runner
+# Without HOSTNAME, Next would listen on the container's own name only, which Docker sets.
+ENV NODE_ENV=production PORT=3000 HOSTNAME=0.0.0.0
+COPY --from=builder /app/.next/standalone ./
+COPY --from=builder /app/.next/static ./.next/static
+COPY --from=builder /app/public ./public
+# Resized images are cached here. It is the only folder the site may write to.
+RUN mkdir -p .next/cache && chown node:node .next/cache
+USER node
 EXPOSE 3000
-
-CMD ["npm", "run", "dev"]
+CMD ["node", "server.js"]
