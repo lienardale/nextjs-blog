@@ -46,7 +46,7 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
   const t = await getTranslations({locale});
 
   return {
-    metadataBase: new URL('https://alienard.vercel.app'),
+    metadataBase: new URL('https://www.alienard.fr'),
     title: t('metaTitle'),
     description: t('metaDescription'),
     icons: {icon: '/hardlink.ico'},
