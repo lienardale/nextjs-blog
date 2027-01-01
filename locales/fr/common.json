@@ -190,5 +190,24 @@
         "live": "En ligne",
         "lines": "lignes",
         "commits": "commits"
+    },
+
+    "legal": {
+        "title": "Mentions légales",
+        "publisher_title": "Éditeur du site",
+        "publisher": "Ce site est le site personnel de {name}, qui en est l’éditeur et le directeur de la publication. Il est édité à titre non professionnel.",
+        "publisher_private": "L’adresse et le numéro de téléphone de l’éditeur ne sont pas affichés, comme le permet l’article 1-1, II de la loi n° 2004-575 du 21 juin 2004. L’hébergeur en dispose (TODO-OWNER : à confirmer).",
+        "contact": "Contacter l’éditeur",
+        "hosting_title": "Hébergement",
+        "hosting_outside_eu": "Cette société est établie aux États-Unis : des données peuvent y être traitées.",
+        "content_title": "Contenus",
+        "content": "Les couvertures, les logos et les noms de marques affichés appartiennent à leurs propriétaires.",
+        "data_title": "Données personnelles et cookies",
+        "data_none": "Le site n’a ni compte, ni publicité, ni outil de mesure d’audience.",
+        "data_form": "Le formulaire de contact n’envoie rien au site : il ouvre votre propre application mail.",
+        "data_host": "Comme tout hébergeur, {host} reçoit l’adresse IP des visiteurs et garde des journaux techniques pendant une durée limitée.",
+        "data_browser": "Le cookie NEXT_LOCALE retient votre langue jusqu’à la fermeture du navigateur. Si vous choisissez le thème clair ou sombre, ce choix reste dans le stockage local de votre navigateur.",
+        "data_embeds": "La page CV affiche un document hébergé par GitHub, et les voyages que vous ouvrez affichent une carte Komoot. Ces services reçoivent alors votre adresse IP et peuvent déposer leurs propres cookies.",
+        "data_rights": "Vous pouvez demander à consulter, corriger ou supprimer vos données par la page Contact. Vous pouvez aussi adresser une réclamation à la CNIL :"
     }
 }

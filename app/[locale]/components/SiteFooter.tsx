@@ -1,3 +1,6 @@
+import {useTranslations} from 'next-intl';
+import {Link} from '../../../lib/i18n/navigation';
+
 const LINKS: {href: string; label: string}[] = [
   {href: 'https://github.com/lienardale', label: 'GitHub'},
   {href: 'https://www.linkedin.com/in/alienard/', label: 'LinkedIn'},
@@ -6,6 +9,7 @@ const LINKS: {href: string; label: string}[] = [
 ];
 
 export default function SiteFooter() {
+  const t = useTranslations();
   const year = new Date().getFullYear();
 
   return (
@@ -27,6 +31,9 @@ export default function SiteFooter() {
               </a>
             );
           })}
+          <Link href="/mentions-legales" className="transition-colors duration-[180ms] hover:text-ink">
+            {t('legal.title')}
+          </Link>
         </div>
       </div>
     </footer>

@@ -190,5 +190,24 @@
         "live": "En línea",
         "lines": "líneas",
         "commits": "commits"
+    },
+
+    "legal": {
+        "title": "Aviso legal",
+        "publisher_title": "Editor del sitio",
+        "publisher": "Este es el sitio personal de {name}, su editor y director de publicación. No se gestiona con fines profesionales.",
+        "publisher_private": "La dirección y el número de teléfono del editor no se muestran, como permite el artículo 1-1, II de la ley francesa n.º 2004-575 de 21 de junio de 2004. El proveedor de alojamiento dispone de ellos (TODO-OWNER: por confirmar).",
+        "contact": "Contactar con el editor",
+        "hosting_title": "Alojamiento",
+        "hosting_outside_eu": "Esta empresa tiene su sede en Estados Unidos, donde pueden tratarse datos.",
+        "content_title": "Contenidos",
+        "content": "Las portadas, los logotipos y los nombres de marcas que se muestran pertenecen a sus propietarios.",
+        "data_title": "Datos personales y cookies",
+        "data_none": "El sitio no tiene cuentas, ni publicidad, ni herramienta de medición de audiencia.",
+        "data_form": "El formulario de contacto no envía nada al sitio: abre su propia aplicación de correo.",
+        "data_host": "Como cualquier proveedor de alojamiento, {host} recibe la dirección IP de los visitantes y conserva registros técnicos durante un tiempo limitado.",
+        "data_browser": "La cookie NEXT_LOCALE recuerda su idioma hasta que cierra el navegador. Si elige el tema claro u oscuro, esa elección queda en el almacenamiento local de su navegador.",
+        "data_embeds": "La página del CV muestra un documento alojado por GitHub, y los viajes que abra muestran un mapa de Komoot. Estos servicios reciben entonces su dirección IP y pueden instalar sus propias cookies.",
+        "data_rights": "Puede solicitar consultar, corregir o suprimir sus datos a través de la página de contacto. También puede presentar una reclamación ante la CNIL, la autoridad francesa de protección de datos:"
     }
 }

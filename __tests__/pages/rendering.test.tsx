@@ -8,6 +8,7 @@
  */
 import React from 'react';
 import {fireEvent, render, screen, within} from '@testing-library/react';
+import {hosting} from '../../lib/hosting';
 
 // ---------------------------------------------------------------------------
 // Shared mocks for server / i18n / Next.js primitives
@@ -513,5 +514,22 @@ describe('Not found page', () => {
     expect(screen.getByRole('heading', {level: 1})).toHaveTextContent('Page not found');
     expect(screen.getByText("The page you're looking for doesn't exist.")).toBeInTheDocument();
     expect(screen.getByRole('link', {name: '← Index'})).toHaveAttribute('href', '/');
+  });
+});
+
+describe('Legal notice', () => {
+  it('names the host and links to the contact page', async () => {
+    const Page = (await import('../../app/[locale]/mentions-legales/page')).default;
+    render(await Page({params}));
+
+    expect(screen.getByRole('heading', {level: 1})).toHaveTextContent('Legal notice');
+    expect(screen.getByRole('link', {name: hosting.name}).parentElement).toHaveTextContent(hosting.address);
+    expect(screen.getByRole('link', {name: 'Contact the publisher'})).toHaveAttribute('href', '/contact');
+  });
+
+  it('is linked from the footer', async () => {
+    const SiteFooter = (await import('../../app/[locale]/components/SiteFooter')).default;
+    render(<SiteFooter />);
+    expect(screen.getByRole('link', {name: 'Legal notice'})).toHaveAttribute('href', '/mentions-legales');
   });
 });

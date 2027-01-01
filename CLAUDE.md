@@ -70,6 +70,12 @@ docker build --platform linux/amd64 -t blog:local . && scripts/smoke-image.sh bl
 CI runs that same smoke test. On `main`, when the repo variable `VPS_DEPLOY` is `true`, the
 `deploy` job sends the tested image to the server, which keeps it only if `/api/health` answers.
 
+### Legal notice — `/mentions-legales`
+
+French law requires it. Its texts are the `legal.*` keys of the four locale files. The host is in
+`lib/hosting.ts`, the only file to change when the site moves. `/legal` and `/legal-notice`
+redirect there (`next.config.ts`).
+
 ### Layout — one 672px column
 
 `app/[locale]/layout.tsx` mounts the chrome once: `TopBar` (menu with Home first, then
