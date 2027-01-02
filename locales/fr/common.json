@@ -195,8 +195,8 @@
     "legal": {
         "title": "Mentions légales",
         "publisher_title": "Éditeur du site",
-        "publisher": "Ce site est le site personnel de {name}, qui en est l’éditeur et le directeur de la publication. Il est édité à titre non professionnel.",
-        "publisher_private": "L’adresse et le numéro de téléphone de l’éditeur ne sont pas affichés, comme le permet l’article 1-1, II de la loi n° 2004-575 du 21 juin 2004. L’hébergeur en dispose (TODO-OWNER : à confirmer).",
+        "publisher": "Ce site est un site personnel, édité à titre non professionnel.",
+        "publisher_private": "Le nom, l’adresse et le numéro de téléphone de l’éditeur ne sont pas affichés, comme le permet l’article 1-1, II de la loi n° 2004-575 du 21 juin 2004. L’hébergeur en dispose.",
         "contact": "Contacter l’éditeur",
         "hosting_title": "Hébergement",
         "hosting_outside_eu": "Cette société est établie aux États-Unis : des données peuvent y être traitées.",

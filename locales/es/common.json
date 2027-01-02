@@ -195,8 +195,8 @@
     "legal": {
         "title": "Aviso legal",
         "publisher_title": "Editor del sitio",
-        "publisher": "Este es el sitio personal de {name}, su editor y director de publicación. No se gestiona con fines profesionales.",
-        "publisher_private": "La dirección y el número de teléfono del editor no se muestran, como permite el artículo 1-1, II de la ley francesa n.º 2004-575 de 21 de junio de 2004. El proveedor de alojamiento dispone de ellos (TODO-OWNER: por confirmar).",
+        "publisher": "Este es un sitio personal. No se gestiona con fines profesionales.",
+        "publisher_private": "El nombre, la dirección y el número de teléfono del editor no se muestran, como permite el artículo 1-1, II de la ley francesa n.º 2004-575 de 21 de junio de 2004. El proveedor de alojamiento dispone de ellos.",
         "contact": "Contactar con el editor",
         "hosting_title": "Alojamiento",
         "hosting_outside_eu": "Esta empresa tiene su sede en Estados Unidos, donde pueden tratarse datos.",

@@ -195,8 +195,8 @@
     "legal": {
         "title": "Legal notice",
         "publisher_title": "Publisher",
-        "publisher": "This is the personal website of {name}, its publisher and publication director. It is not run as a business.",
-        "publisher_private": "The publisher’s address and telephone number are not shown, as article 1-1, II of French law no. 2004-575 of 21 June 2004 allows. The host has them (TODO-OWNER: to be confirmed).",
+        "publisher": "This is a personal website. It is not run as a business.",
+        "publisher_private": "The publisher’s name, address and telephone number are not shown, as article 1-1, II of French law no. 2004-575 of 21 June 2004 allows. The host has them.",
         "contact": "Contact the publisher",
         "hosting_title": "Hosting",
         "hosting_outside_eu": "This company is based in the United States, where data may be processed.",

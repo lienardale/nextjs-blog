@@ -195,8 +195,8 @@
     "legal": {
         "title": "Impressum",
         "publisher_title": "Herausgeber",
-        "publisher": "Dies ist die persönliche Website von {name}, zugleich Herausgeber und verantwortlich für den Inhalt. Sie wird nicht beruflich betrieben.",
-        "publisher_private": "Anschrift und Telefonnummer des Herausgebers werden nicht angezeigt, wie es Artikel 1-1, II des französischen Gesetzes Nr. 2004-575 vom 21. Juni 2004 erlaubt. Sie liegen dem Hoster vor (TODO-OWNER: zu bestätigen).",
+        "publisher": "Dies ist eine persönliche Website. Sie wird nicht beruflich betrieben.",
+        "publisher_private": "Name, Anschrift und Telefonnummer des Herausgebers werden nicht angezeigt, wie es Artikel 1-1, II des französischen Gesetzes Nr. 2004-575 vom 21. Juni 2004 erlaubt. Sie liegen dem Hoster vor.",
         "contact": "Kontakt zum Herausgeber",
         "hosting_title": "Hosting",
         "hosting_outside_eu": "Dieses Unternehmen hat seinen Sitz in den USA, wo Daten verarbeitet werden können.",

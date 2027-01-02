@@ -73,8 +73,9 @@ CI runs that same smoke test. On `main`, when the repo variable `VPS_DEPLOY` is 
 ### Legal notice — `/mentions-legales`
 
 French law requires it. Its texts are the `legal.*` keys of the four locale files. The host is in
-`lib/hosting.ts`, the only file to change when the site moves. `/legal` and `/legal-notice`
-redirect there (`next.config.ts`).
+`lib/hosting.ts`, the only file to change when the site moves. Nobody is named, which the law
+allows only while the host has the publisher's name, address and telephone number. `/legal` and
+`/legal-notice` redirect there (`next.config.ts`).
 
 ### Layout — one 672px column
 
