@@ -16,7 +16,7 @@ describe('sitemap', () => {
     expect(urls.has(`${BASE}/${locale}`)).toBe(true);
   });
 
-  it.each(['experience', 'education', 'skills', 'about_me', 'hobbies', 'posts', 'contact'])(
+  it.each(['experience', 'education', 'skills', 'about_me', 'hobbies', 'posts', 'contact', 'mentions-legales'])(
     'lists the %s overview in every locale',
     (section) => {
       for (const locale of LOCALES) {

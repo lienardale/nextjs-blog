@@ -43,6 +43,11 @@ location=$(curl -s -m 20 -o /dev/null -w '%header{location}' -H 'Host: www.alien
   -H 'X-Forwarded-Host: www.alienard.fr' -H 'X-Forwarded-Proto: https' "$base/en" || true)
 check / "${location#https://www.alienard.fr}" '/en redirect'
 
+for prefix in '' /fr /de /es; do
+  check 200 "$(status "$prefix/mentions-legales")" "$prefix/mentions-legales"
+  check 308 "$(status "$prefix/legal")" "$prefix/legal redirect"
+done
+
 drafts=$(sed -nE "s/.*\{id: '([^']+)'.*draft: true.*/\1/p" lib/registry.ts)
 [[ -n "$drafts" ]] || { echo 'FAIL  no draft post found in lib/registry.ts'; failed=1; }
 for id in $drafts; do

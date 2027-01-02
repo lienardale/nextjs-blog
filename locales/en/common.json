@@ -190,5 +190,24 @@
         "live": "Live",
         "lines": "lines",
         "commits": "commits"
+    },
+
+    "legal": {
+        "title": "Legal notice",
+        "publisher_title": "Publisher",
+        "publisher": "This is a personal website. It is not run as a business.",
+        "publisher_private": "The publisher’s name, address and telephone number are not shown, as article 1-1, II of French law no. 2004-575 of 21 June 2004 allows. The host has them.",
+        "contact": "Contact the publisher",
+        "hosting_title": "Hosting",
+        "hosting_outside_eu": "This company is based in the United States, where data may be processed.",
+        "content_title": "Content",
+        "content": "The covers, logos and brand names shown belong to their owners.",
+        "data_title": "Personal data and cookies",
+        "data_none": "The site has no accounts, no advertising and no audience measurement tool.",
+        "data_form": "The contact form sends nothing to the site: it opens your own mail app.",
+        "data_host": "Like any host, {host} receives visitors’ IP addresses and keeps technical logs for a limited time.",
+        "data_browser": "The NEXT_LOCALE cookie remembers your language until you close the browser. If you pick the light or dark theme, that choice stays in your browser’s local storage.",
+        "data_embeds": "The CV page shows a document hosted by GitHub, and the trips you open show a Komoot map. These services then receive your IP address and may set their own cookies.",
+        "data_rights": "You can ask to see, correct or delete your data through the Contact page. You can also complain to the CNIL, the French data protection authority:"
     }
 }

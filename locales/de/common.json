@@ -190,5 +190,24 @@
         "live": "Live",
         "lines": "Zeilen",
         "commits": "Commits"
+    },
+
+    "legal": {
+        "title": "Impressum",
+        "publisher_title": "Herausgeber",
+        "publisher": "Dies ist eine persönliche Website. Sie wird nicht beruflich betrieben.",
+        "publisher_private": "Name, Anschrift und Telefonnummer des Herausgebers werden nicht angezeigt, wie es Artikel 1-1, II des französischen Gesetzes Nr. 2004-575 vom 21. Juni 2004 erlaubt. Sie liegen dem Hoster vor.",
+        "contact": "Kontakt zum Herausgeber",
+        "hosting_title": "Hosting",
+        "hosting_outside_eu": "Dieses Unternehmen hat seinen Sitz in den USA, wo Daten verarbeitet werden können.",
+        "content_title": "Inhalte",
+        "content": "Die gezeigten Cover, Logos und Markennamen gehören ihren Inhabern.",
+        "data_title": "Personenbezogene Daten und Cookies",
+        "data_none": "Die Website hat weder Benutzerkonten noch Werbung noch ein Werkzeug zur Besuchermessung.",
+        "data_form": "Das Kontaktformular sendet nichts an die Website: Es öffnet Ihr eigenes E-Mail-Programm.",
+        "data_host": "Wie jeder Hoster erhält {host} die IP-Adressen der Besucher und bewahrt technische Protokolle für begrenzte Zeit auf.",
+        "data_browser": "Das Cookie NEXT_LOCALE merkt sich Ihre Sprache, bis Sie den Browser schließen. Wenn Sie das helle oder dunkle Design wählen, bleibt diese Wahl im lokalen Speicher Ihres Browsers.",
+        "data_embeds": "Die Seite mit dem Lebenslauf zeigt ein bei GitHub gehostetes Dokument, und die Reisen, die Sie öffnen, zeigen eine Komoot-Karte. Diese Dienste erhalten dann Ihre IP-Adresse und können eigene Cookies setzen.",
+        "data_rights": "Über die Kontaktseite können Sie Auskunft über Ihre Daten, deren Berichtigung oder Löschung verlangen. Sie können sich auch bei der französischen Datenschutzbehörde CNIL beschweren:"
     }
 }

@@ -15,6 +15,7 @@ const categories: Record<string, string[]> = {
   posts: ['ssg-ssr', 'pre-rendering', 'building-modern-blog', 'typescript-react-patterns', 'next-intl-guide'],
   // Overview only, no detail pages.
   contact: [],
+  'mentions-legales': [],
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
